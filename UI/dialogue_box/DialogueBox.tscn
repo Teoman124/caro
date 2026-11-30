@@ -3,12 +3,34 @@
 [ext_resource type="Script" uid="uid://cbjfdnhowicfe" path="res://UI/dialogue_box/dialogue_box.gd" id="1_8l0qh"]
 
 [node name="DialogueBox" type="CanvasLayer"]
+layer = 10
 script = ExtResource("1_8l0qh")
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
-offset_top = 200.0
-offset_right = 40.0
-offset_bottom = 252.19
+offset_left = 50.0
+offset_top = 180.0
+offset_right = 270.0
+offset_bottom = 220.0
 
 [node name="Panel" type="Panel" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 35.0
+offset_bottom = 35.0
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer"]
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/Panel"]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 5.0
+offset_right = 215.0
+offset_bottom = 35.355
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/Panel/MarginContainer2"]
 layout_mode = 2

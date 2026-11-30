@@ -311,7 +311,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_enwbc")
 }],
-"loop": false,
+"loop": true,
 "name": &"walk_down",
 "speed": 5.0
 }, {
@@ -364,7 +364,7 @@ shape = SubResource("RectangleShape2D_enwbc")
 sprite_frames = SubResource("SpriteFrames_itvsw")
 animation = &"walk_down"
 frame = 3
-frame_progress = 1.0
+frame_progress = 0.15752174
 
 [node name="Area2D" type="Area2D" parent="."]
 

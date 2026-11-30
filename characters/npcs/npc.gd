@@ -2,8 +2,10 @@
 extends Node2D
 class_name npc_script
 
+@export_group("Dialogue")
 @export var npc_name: String = "NPC"
-@export_multiline var dialogue_text: String = "Hallo reiziger!"
+@export_multiline var dialogue_lines: PackedStringArray = ["Hallo reiziger!"]
+@export var portraits: Array[Texture2D] = []  # Eén portret per dialoogregel
 
 @onready var area: Area2D = $Area2D
 
@@ -31,7 +33,17 @@ func _unhandled_input(event: InputEvent):
 		get_viewport().set_input_as_handled()
 
 func _start_dialogue():
-	var lines := [
-		{"speaker": npc_name, "text": dialogue_text}
-	]
+	var lines := []
+	for i in range(dialogue_lines.size()):
+		# Kies het portret dat bij deze regel hoort.
+		# Als er niet genoeg portretten zijn, gebruik het laatste portret.
+		var chosen_portrait: Texture2D = null
+		if portraits.size() > 0:
+			chosen_portrait = portraits[mini(i, portraits.size() - 1)]
+		
+		lines.append({
+			"speaker": npc_name,
+			"text": dialogue_lines[i],
+			"portrait": chosen_portrait
+		})
 	DialogueManager.start_dialogue(lines)

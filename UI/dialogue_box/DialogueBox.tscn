@@ -7,10 +7,10 @@ layer = 10
 script = ExtResource("1_8l0qh")
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
-offset_left = 50.0
-offset_top = 180.0
-offset_right = 270.0
-offset_bottom = 220.0
+offset_left = 48.0
+offset_top = 178.0
+offset_right = 272.0
+offset_bottom = 222.0
 
 [node name="Panel" type="Panel" parent="MarginContainer"]
 layout_mode = 2
@@ -19,18 +19,21 @@ layout_mode = 2
 layout_mode = 0
 offset_left = 5.0
 offset_top = 5.0
-offset_right = 35.0
-offset_bottom = 35.0
+offset_right = 39.0
+offset_bottom = 39.0
 
 [node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer"]
 layout_mode = 2
 
 [node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/Panel"]
 layout_mode = 0
-offset_left = 40.0
+offset_left = 44.0
 offset_top = 5.0
-offset_right = 215.0
-offset_bottom = 35.355
+offset_right = 219.0
+offset_bottom = 39.0
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/Panel/MarginContainer2"]
 layout_mode = 2
+theme_override_font_sizes/normal_font_size = 12
+text = "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+horizontal_alignment = 1

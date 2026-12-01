@@ -1,0 +1,64 @@
+#farmboy
+#EN
+
+farmboy chuck
+
+hey chuck!
+oh hey cara, what brings you here
+im here to pick up milk for grandma 
+oh allright ill get that for you in just a minute 
+
+
+v1 
+i can help you with your barn
+really! you could, that would be awsome 
+zonder paintbrush
+    oh but you need to have a paintbrush first 
+met paintbrush
+    you can have the paint bucket if your finnished 
+
+    dan heb je een mini game 
+
+
+v2 
+owww 
+what happend i hurt my back, i cant work like this!
+could you help me cara? ill give you the bucket of paint as payment if you help me plant my wheat seeds.
+
+mini game of plainting seeds
+mini game 
+    you go to the place you need to plant and you need to click in the right moment 12 times 
+
+Cara: Hey Chuck.
+Chuck: Oh hey Cara! What brings you here?
+Cara: I'm here to pick up milk for grandma.
+Chuck: Oh, right! Milk! I'll get that for you in just a minute.
+
+[Chuck walkes to the barn and then turns around]
+
+Chuck: Ugh... actually, Cara, while you're here... could you maybe help me with something?
+Cara: What's wrong?
+Chuck: I wanna paint the barn today. But... I don't have a paintbrush.
+Chuck: I've got the paint ready and everything.
+Chuck: Could you get me a paintbrush? The shopkeeper probably has one.
+Chuck: If you bring it back, I'll let you have the rest of the paint bucket. Deal?
+
+[Branch: speler heeft nog geen paintbrush]
+
+Cara: I don't have a paintbrush yet, but I'll go get one.
+Chuck: Awesome! I'll be here. Probably. Unless I get distracted. Which happens. A lot.
+Chuck: Oh! And don't forget the milk! Grandma's waiting!
+
+[Branch: speler heeft al een paintbrush]
+
+Cara: I've got a paintbrush!
+Chuck: Really?! You're the best, Cara!
+Chuck: Alright, let's paint this barn! I'll do the high parts, you do the... uh... the parts I can't reach. Which is most of them, honestly.
+
+[Start mini-game: 12 keer op het juiste moment klikken om planken te schilderen]
+
+[Na mini-game]
+
+Chuck: Look at it! It's beautiful! Well... mostly. You missed a spot there. And there. And... okay, it's perfect.
+Chuck: A deal's a deal. Here's the rest of the red paint. I hope you make something amazing with it!
+Chuck: Oh, and here's the milk for grandma. Tell her I said hi!

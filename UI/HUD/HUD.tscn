@@ -1,8 +1,11 @@
-[gd_scene format=3 uid="uid://c7gio7lu2lovq"]
+[gd_scene load_steps=2 format=3 uid="uid://c7gio7lu2lovq"]
+
+[ext_resource type="Script" uid="uid://cbd4g3f62xmpo" path="res://UI/HUD/hud.gd" id="1_0ktxb"]
 
 [node name="Hud" type="Control"]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("1_0ktxb")
 
 [node name="OutputGameObj" type="Label" parent="."]
 layout_mode = 0

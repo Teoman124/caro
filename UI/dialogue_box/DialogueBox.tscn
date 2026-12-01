@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://cbjfdnhowicfe" path="res://UI/dialogue_box/dialogue_box.gd" id="1_8l0qh"]
 
 [node name="DialogueBox" type="CanvasLayer"]
-layer = 10
 script = ExtResource("1_8l0qh")
 
 [node name="MarginContainer" type="MarginContainer" parent="."]

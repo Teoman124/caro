@@ -1,0 +1,42 @@
+[gd_scene load_steps=7 format=3 uid="uid://bt08rcp42qno"]
+
+[ext_resource type="Script" uid="uid://deeaf3gh4g36g" path="res://characters/npcs/fisherman/fisherman.gd" id="1_35b6i"]
+[ext_resource type="Texture2D" uid="uid://8s4kkkat87ec" path="res://sprites/!temp/placeholder characters/16x32 Rotate-Sheet.png" id="2_c7xh6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q7f2h"]
+size = Vector2(16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7f2h"]
+atlas = ExtResource("2_c7xh6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vmxvl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7f2h")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_403p0"]
+size = Vector2(16, 32)
+
+[node name="Fisherman" type="CharacterBody2D"]
+script = ExtResource("1_35b6i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_q7f2h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_vmxvl")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, 16)
+shape = SubResource("RectangleShape2D_403p0")
+debug_color = Color(0.9454847, 0, 0.3893151, 0.41960785)

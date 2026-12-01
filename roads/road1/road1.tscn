@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b4vo1777yo3vr" path="res://characters/Player/Player.tscn" id="1_0prel"]
 [ext_resource type="PackedScene" uid="uid://ik2mcpo8x5gy" path="res://UI/dialogue_box/DialogueBox.tscn" id="2_md6a6"]
-[ext_resource type="PackedScene" uid="uid://bhi51dgfsl7fv" path="res://characters/npcs/grandma/Grandma.tscn" id="3_md6a6"]
+[ext_resource type="PackedScene" uid="uid://bt08rcp42qno" path="res://characters/npcs/fisherman/Fisherman.tscn" id="3_md6a6"]
 
 [node name="Road1" type="Node2D"]
 
@@ -11,5 +11,5 @@ position = Vector2(160, 120)
 
 [node name="DialogueBox" parent="." instance=ExtResource("2_md6a6")]
 
-[node name="Grandma" parent="." instance=ExtResource("3_md6a6")]
-position = Vector2(74, 77)
+[node name="Fisherman" parent="." instance=ExtResource("3_md6a6")]
+position = Vector2(105, 102)

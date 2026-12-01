@@ -136,13 +136,13 @@ region = Rect2(0, 0, 32, 32)
 atlas = ExtResource("2_l6qrd")
 region = Rect2(32, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_srhiw"]
-atlas = ExtResource("2_l6qrd")
-region = Rect2(64, 0, 32, 32)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_enwbc"]
 atlas = ExtResource("2_l6qrd")
 region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_srhiw"]
+atlas = ExtResource("2_l6qrd")
+region = Rect2(64, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o1eki"]
 atlas = ExtResource("2_l6qrd")
@@ -306,12 +306,12 @@ animations = [{
 "texture": SubResource("AtlasTexture_ofsc6")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_srhiw")
+"texture": SubResource("AtlasTexture_enwbc")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_enwbc")
+"texture": SubResource("AtlasTexture_srhiw")
 }],
-"loop": true,
+"loop": false,
 "name": &"walk_down",
 "speed": 5.0
 }, {
@@ -351,7 +351,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ofsc6"]
-size = Vector2(32, 48)
+size = Vector2(48, 48)
 
 [node name="Player" type="CharacterBody2D"]
 script = ExtResource("1_on1tb")
@@ -364,7 +364,7 @@ shape = SubResource("RectangleShape2D_enwbc")
 sprite_frames = SubResource("SpriteFrames_itvsw")
 animation = &"walk_down"
 frame = 3
-frame_progress = 0.15752174
+frame_progress = 1.0
 
 [node name="Area2D" type="Area2D" parent="."]
 

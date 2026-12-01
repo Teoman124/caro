@@ -6,7 +6,7 @@
 
 [node name="Road1" type="Node2D"]
 
-[node name="Player" parent="." instance=ExtResource("1_0prel")]
+[node name="Player" parent="." groups=["player"] instance=ExtResource("1_0prel")]
 position = Vector2(160, 120)
 
 [node name="DialogueBox" parent="." instance=ExtResource("2_md6a6")]

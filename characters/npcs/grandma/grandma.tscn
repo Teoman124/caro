@@ -10,6 +10,7 @@
 size = Vector2(10, 15.042016)
 
 [node name="Grandma" type="CharacterBody2D"]
+collision_layer = 4
 script = ExtResource("1_xcswh")
 
 [node name="CollisionShapeBody" type="CollisionShape2D" parent="."]
@@ -20,6 +21,9 @@ debug_color = Color(0.93767554, 1.4246702e-05, 0.6290863, 0.41960785)
 sprite_frames = SubResource("SpriteFrames_kc1y3")
 
 [node name="InteractArea" type="Area2D" parent="."]
+unique_name_in_owner = true
+collision_layer = 4
+collision_mask = 2
 
 [node name="CollisionShapeArea" type="CollisionShape2D" parent="InteractArea"]
 position = Vector2(0, 5.042016)

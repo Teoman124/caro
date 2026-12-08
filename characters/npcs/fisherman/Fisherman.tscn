@@ -22,9 +22,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_403p0"]
-size = Vector2(16, 32)
+size = Vector2(24, 24)
 
 [node name="Fisherman" type="CharacterBody2D"]
+collision_layer = 4
 script = ExtResource("1_35b6i")
 
 [node name="CollisionShapeBody" type="CollisionShape2D" parent="."]
@@ -36,8 +37,10 @@ sprite_frames = SubResource("SpriteFrames_vmxvl")
 
 [node name="InteractArea" type="Area2D" parent="."]
 unique_name_in_owner = true
+collision_layer = 4
+collision_mask = 2
 
 [node name="CollisionShapeArea" type="CollisionShape2D" parent="InteractArea"]
-position = Vector2(0, 16)
+position = Vector2(0, 28)
 shape = SubResource("RectangleShape2D_403p0")
 debug_color = Color(0.9454847, 0, 0.3893151, 0.41960785)

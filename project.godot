@@ -21,6 +21,8 @@ DialogueManager="*res://data/DialogueManager.gd"
 QuestManager="*res://data/QuestManager.gd"
 GameState="*res://data/GameState.gd"
 InteractionManager="*res://data/InteractionManager.gd"
+DialogueBox="*res://UI/dialogue_box/DialogueBox.tscn"
+SceneTransition="*res://UI/SceneTransition/SceneTransition.tscn"
 
 [display]
 

@@ -11,6 +11,7 @@ size = Vector2(10, 15.042016)
 
 [node name="Grandma" type="CharacterBody2D"]
 collision_layer = 4
+collision_mask = 2
 script = ExtResource("1_xcswh")
 
 [node name="CollisionShapeBody" type="CollisionShape2D" parent="."]

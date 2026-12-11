@@ -1,6 +1,9 @@
 # game_state.gd
 extends Node
 
+#spwan
+var spawn_point_name: String = ""
+
 # De verschillende "modi" waarin je game kan verkeren
 enum State {
 	PLAYING,    # De speler kan lopen

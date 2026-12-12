@@ -1,0 +1,67 @@
+[gd_scene load_steps=2 format=3 uid="uid://65i42imkqcp2"]
+
+[ext_resource type="Script" uid="uid://b1mnij6uqp55d" path="res://UI/quick menu/quick_menu.gd" id="1_2b1db"]
+
+[node name="QuickMenu" type="CanvasLayer"]
+script = ExtResource("1_2b1db")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+offset_right = 320.0
+offset_bottom = 240.0
+color = Color(0.4351923, 0.43519226, 0.43519226, 1)
+
+[node name="MainMenuContainer" type="CenterContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ExitPopup" type="Panel" parent="MainMenuContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenuContainer/ExitPopup"]
+layout_mode = 0
+offset_right = 69.0
+offset_bottom = 40.0
+
+[node name="YesButton" type="Button" parent="MainMenuContainer/ExitPopup/HBoxContainer"]
+layout_mode = 2
+text = "yes"
+
+[node name="NoButton" type="Button" parent="MainMenuContainer/ExitPopup/HBoxContainer"]
+layout_mode = 2
+text = "No"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MainMenuContainer/ExitPopup"]
+layout_mode = 0
+offset_left = -58.0
+offset_top = 62.0
+offset_right = 96.0
+offset_bottom = 100.0
+text = "are you sure you want to exit the game "
+
+[node name="MainMenu" type="VBoxContainer" parent="MainMenuContainer"]
+visible = false
+layout_mode = 2
+alignment = 1
+
+[node name="InventoryButton" type="Button" parent="MainMenuContainer/MainMenu"]
+layout_mode = 2
+text = "Inventory"
+
+[node name="QuestButton" type="Button" parent="MainMenuContainer/MainMenu"]
+layout_mode = 2
+text = "Quest"
+
+[node name="MapButton" type="Button" parent="MainMenuContainer/MainMenu"]
+layout_mode = 2
+text = "Map"
+
+[node name="SaveButton" type="Button" parent="MainMenuContainer/MainMenu"]
+layout_mode = 2
+text = "Save"
+
+[node name="ExitButton" type="Button" parent="MainMenuContainer/MainMenu"]
+layout_mode = 2
+text = "Exit"
